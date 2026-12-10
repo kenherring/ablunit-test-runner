@@ -87,7 +87,7 @@
 		"watch": "npm run build -- --watch"
 	},
 	"dependencies": {
-		"minimatch": "^11.0.10",
+		"minimatch": "^11.0.11",
 		"node-json-minify": "^3.0.0",
 		"tree-kill": "^1.2.2",
 		"xml2js": "^0.6.2"
@@ -98,7 +98,7 @@
 		"@types/node": "24.x",
 		"@types/vscode": "1.96.0",
 		"@types/xml2js": "^0.4.14",
-		"@vscode/test-cli": "^0.0.15",
+		"@vscode/test-cli": "^0.0.16",
 		"@vscode/test-electron": "^3.1.0",
 		"@vscode/vsce": "^4.1.1",
 		"esbuild": "^0.28.2",
