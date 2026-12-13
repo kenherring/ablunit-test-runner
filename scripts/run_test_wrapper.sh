@@ -192,7 +192,7 @@ save_and_print_debug_output () {
 	TO_DIR="$HOME"/.vscode-test/$(basename "$FROM_DIR")
 	if [ ! -d "$TO_DIR" ] && [ -n "$FROM_DIR" ]; then
 		mkdir -p "$HOME"/.vscode-test/
-		cp -r "$FROM_DIR" "$TO_DIR"
+		cp -R "$FROM_DIR" "$TO_DIR"
 	fi
 
 	log_it "----- FAILURES - start -----"
