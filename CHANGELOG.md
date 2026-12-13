@@ -1,6 +1,6 @@
-# [1.4.51](https://github.com/kenherring/ablunit-test-runner/releases/tag/1.4.51) - 2026-12-02 (pre-release)
+# [1.4.51](https://github.com/kenherring/ablunit-test-runner/releases/tag/1.4.51) - 2026-12-13 (pre-release)
 
-* build(deps-dev): bump cross-spawn from 7.0.3 to 7.1.2 in /dummy-ext in the npm_and_yarn group across 1 directory (#662)
+* Bump test target to OpenEdge 12.2.20 (#666)
 * build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in the npm_and_yarn group across 1 directory (#663)
 * build(deps): bump minimatch from 11.0.8 to 11.0.9 (#661)
 * build(deps-dev): bump typescript-eslint from 8.73.0 to 8.74.0 (#659)
