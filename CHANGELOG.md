@@ -1,5 +1,6 @@
 # [1.4.49](https://github.com/kenherring/ablunit-test-runner/releases/tag/1.4.49) - 2026-11-26 (pre-release)
 
+* Bump test target to OpenEdge 12.2.20 (#660)
 * build(deps-dev): bump typescript-eslint from 8.72.2 to 8.73.0 (#654)
 * build(deps): bump minimatch from 11.0.5 to 11.0.8 (#651)
 * Skip flaky tests (#657)
