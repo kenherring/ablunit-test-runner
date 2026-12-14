@@ -85,7 +85,7 @@ suite('proj1 - Extension Test Suite', () => {
 					assert.tests.count(32)
 					assert.tests.passed(25)
 					assert.tests.errored(4)
-				} else if (oeVersion()?.startsWith('13.0')) {
+				} else if (oeVersion()?.startsWith('13.')) {
 					// seems to be a bug in test count for test_16.p, showing 2 test cases in results.xml even though there is only 1 test case
 					assert.tests.count(33)
 					assert.tests.passed(25)
@@ -109,7 +109,7 @@ suite('proj1 - Extension Test Suite', () => {
 		// this isn't officially supported and won't syntac check in the settings.json file(s), but it works
 		await updateConfig('ablunit.files.exclude', 'compileError*.p')
 		await runAllTests()
-		if (oeVersion()?.startsWith('13.0')) {
+		if (oeVersion()?.startsWith('13.')) {
 			// see note in proj1.2
 			assert.tests.count(33)
 		} else {
@@ -216,7 +216,7 @@ suite('proj1 - Extension Test Suite', () => {
 		// run tests and assert test count
 		await runAllTests()
 			.then(() => {
-				if (oeVersion()?.startsWith('13.0')) {
+				if (oeVersion()?.startsWith('13.')) {
 					// see note in proj1.2
 					assert.tests.count(32)
 					assert.tests.passed(24)
@@ -300,7 +300,7 @@ suite('proj1 - Extension Test Suite', () => {
 		FileUtils.copyFile(Uri.joinPath(workspaceUri, '.vscode', 'ablunit-test-profile.proj1.16.json'), Uri.joinPath(workspaceUri, '.vscode', 'ablunit-test-profile.json'), { force: true })
 		const p = runTestsInFile('test_16.p')
 			.then(() => {
-				if (oeVersion()?.startsWith('13.0')) {
+				if (oeVersion()?.startsWith('13.')) {
 					// see note in proj1.2
 					assert.tests.count(2)
 				} else {

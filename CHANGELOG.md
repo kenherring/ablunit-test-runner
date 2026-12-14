@@ -1,5 +1,18 @@
-# [1.4.49](https://github.com/kenherring/ablunit-test-runner/releases/tag/1.4.49) - 2026-11-26 (pre-release)
+# [1.4.53](https://github.com/kenherring/ablunit-test-runner/releases/tag/1.4.53) - 2026-12-14 (pre-release)
 
+* Flaky test fixes (#674)
+* build(deps): bump minimatch from 11.0.10 to 11.0.12 (#670)
+* build(deps-dev): bump cross-spawn from 7.0.3 to 7.1.2 in /dummy-ext in the npm_and_yarn group across 1 directory (#662)
+* Fix unit tests for OE 13.1; skip flaky tests (#673)
+* Bump test target to OpenEdge 13.1.0 (#667)
+* Skip flaky tests (#672)
+* build(deps): bump serialize-javascript from 7.1.2 to 7.1.5 in the npm_and_yarn group across 1 directory (#665)
+* Bump test target to OpenEdge 12.2.20 (#666)
+* build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in the npm_and_yarn group across 1 directory (#663)
+* build(deps): bump minimatch from 11.0.8 to 11.0.9 (#661)
+* build(deps-dev): bump typescript-eslint from 8.73.0 to 8.74.0 (#659)
+* build(deps): bump SonarSource/sonarqube-scan-action from 8.5.0 to 8.5.1 (#660)
+* build(deps-dev): bump @vscode/vsce from 4.1.0 to 4.1.1 (#656)
 * build(deps-dev): bump typescript-eslint from 8.72.2 to 8.73.0 (#654)
 * build(deps): bump minimatch from 11.0.5 to 11.0.8 (#651)
 * Skip flaky tests (#657)
@@ -121,7 +134,7 @@
 * Bump esbuild from 0.27.0 to 0.27.1 (#457)
 * Bump jws from 3.2.2 to 3.2.3 in the npm_and_yarn group across 1 directory (#455)
 
-**Full Changelog**: [1.4.4...1.4.49](https://github.com/kenherring/ablunit-test-runner/compare/1.4.4...1.4.49)
+**Full Changelog**: [1.4.4...1.4.53](https://github.com/kenherring/ablunit-test-runner/compare/1.4.4...1.4.53)
 
 # [1.4.4](https://github.com/kenherring/ablunit-test-runner/releases/tag/1.4.4) - 2025-11-26 (pre-release)
 
