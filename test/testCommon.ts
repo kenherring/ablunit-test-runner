@@ -262,6 +262,7 @@ export async function deleteRcode (workspaceFolder?: WorkspaceFolder) {
 		const g = globSync('**/*.r', { cwd: workspaceFolder.uri.fsPath }).map((f) => Uri.joinPath(workspaceFolder.uri, f))
 		log.info('deleting ' + g.length + ' rcode files')
 		FileUtils.deleteFile(g)
+		await sleep(250)
 	}
 
 	let rcodeCount = getRcodeCount(workspaceFolder)
