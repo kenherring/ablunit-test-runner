@@ -14,9 +14,9 @@ function createTempFile () {
 }
 
 async function restoreProjectConfig () {
+	await deleteRcode()
 	log.info('restoring openedge-project.json file')
 	FileUtils.copyFile(backupProjectFile, 'openedge-project.json', { preserveTimestamps: true})
-	await deleteRcode()
 	await restartLangServer(32)
 }
 
@@ -652,8 +652,7 @@ test('proj0.28 - database connection needed but not configured', async () => {
 	return
 })
 
-// flaky test - "rcode files not deleted! rcodeCount=4"
-test.skip('proj0.29 - database connection not valid', async () => {
+test('proj0.29 - database connection not valid', async () => {
 	FileUtils.copyFile('openedge-project.test29.json', 'openedge-project.json')
 
 	await runTestsInFile('src/dirA/dir1/testInDir.p').then(() => {
