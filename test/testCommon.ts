@@ -263,6 +263,7 @@ export async function deleteRcode (workspaceFolder?: WorkspaceFolder) {
 		log.info('deleting ' + g.length + ' rcode files')
 		FileUtils.deleteFile(g)
 	}
+	await sleep(250)
 
 	let rcodeCount = getRcodeCount(workspaceFolder)
 	if (rcodeCount > 0) {
