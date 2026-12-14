@@ -39,6 +39,7 @@ jobs:
           fetch-depth: 0
           ref: ${{ github.event_name == 'pull_request_target' && github.head_ref || github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.ref_name }}
           token: ${{ secrets.MY_GITHUB_TOKEN || github.token }}
+          allow-unsafe-pr-checkout: true
       - name: Run ShellCheck
         uses: ludeeus/action-shellcheck@2.0.0
         with:
