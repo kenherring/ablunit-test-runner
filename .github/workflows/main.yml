@@ -26,21 +26,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      # - name: validate user
-      #   if: ${{ github.event_name == 'pull_request_target' }}
-      #   run: |
-      #     echo "github.actor=${{ github.actor }}"
-      #     if [ "${{ github.actor }}" != "kenherring" ] && [ "${{ github.actor }}" != "dependabot[bot]" ]; then
-      #       echo "Unauthorized user. Stopping workflow run..."
-      #       exit 1
-      #     fi
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
           allow-unsafe-pr-checkout: true
-          repository: github.event.pull_request.head.repo.full_name
-          ref: github.event.pull_request.head.sha
-          # ref: ${{ github.event_name == 'pull_request_target' && github.head_ref || github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.ref_name }}
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
           token: ${{ secrets.MY_GITHUB_TOKEN || github.token }}
       - name: Run ShellCheck
         uses: ludeeus/action-shellcheck@2.0.0
@@ -81,9 +72,8 @@ jobs:
         with:
           fetch-depth: 0
           allow-unsafe-pr-checkout: true
-          repository: github.event.pull_request.head.repo.full_name
-          ref: github.event.pull_request.head.sha
-          # ref: ${{ github.event_name == 'pull_request_target' && github.head_ref || github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.ref_name }}
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
       - run: ./scripts/run_test_wrapper.sh
       - run: ./scripts/sonar_test_results_merge.sh
       - name: SonarQube Scan - main
@@ -116,9 +106,8 @@ jobs:
         with:
           fetch-depth: 0
           allow-unsafe-pr-checkout: true
-          repository: github.event.pull_request.head.repo.full_name
-          ref: github.event.pull_request.head.sha
-          # ref: ${{ github.event_name == 'pull_request_target' && github.head_ref || github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.ref_name }}
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
       - uses: actions/download-artifact@v8
         with:
           name: package-artifact
