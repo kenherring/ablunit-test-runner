@@ -68,7 +68,6 @@ jobs:
       PROGRESS_CFG_BASE64: ${{ secrets.PROGRESS_CFG_BASE64 }}
     steps:
       - uses: actions/checkout@v7
-        continue-on-error: true
         with:
           fetch-depth: 0
           allow-unsafe-pr-checkout: true
