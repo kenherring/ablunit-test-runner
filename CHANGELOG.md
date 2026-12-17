@@ -1,5 +1,6 @@
 # [1.4.53](https://github.com/kenherring/ablunit-test-runner/releases/tag/1.4.53) - 2026-12-14 (pre-release)
 
+* Allow CI to checkout forked PRs (#675)
 * Flaky test fixes (#674)
 * build(deps): bump minimatch from 11.0.10 to 11.0.12 (#670)
 * build(deps-dev): bump cross-spawn from 7.0.3 to 7.1.2 in /dummy-ext in the npm_and_yarn group across 1 directory (#662)
