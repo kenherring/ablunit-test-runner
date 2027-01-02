@@ -108,7 +108,7 @@
 		"mocha": "^12.0.3",
 		"mocha-multi-reporters": "^1.5.2",
 		"mocha-reporter-sonarqube": "2.1.1",
-		"typescript": "^5.9.3",
+		"typescript": "^7.1.2",
 		"typescript-eslint": "^8.77.0"
 	},
 	"contributes": {
